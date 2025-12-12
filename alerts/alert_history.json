@@ -1,0 +1,1397 @@
+[
+  {
+    "type": "فأس",
+    "location": "المحمية الشمالية",
+    "time": "2025-12-11 17:31:00",
+    "risk": "مرتفع",
+    "top": "65%",
+    "left": "60%",
+    "camera_id": 1,
+    "all_detections": [
+      {
+        "class": "axe",
+        "class_ar": "فأس",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:31:00.165849"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "فأس",
+    "location": "محمية تجريبية",
+    "time": "2025-12-11 17:31:00",
+    "risk": "مرتفع",
+    "top": "65%",
+    "left": "60%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "axe",
+        "class_ar": "فأس",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:31:00.165849"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "حريق غير قانوني",
+    "location": "منطقة الوادي",
+    "time": "2025-12-11 17:30:52",
+    "risk": "مرتفع",
+    "top": "40%",
+    "left": "60%",
+    "camera_id": 3,
+    "all_detections": [
+      {
+        "class": "illegal_fire",
+        "class_ar": "حريق غير قانوني",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:30:52.009127"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "حريق غير قانوني",
+    "location": "محمية تجريبية",
+    "time": "2025-12-11 17:30:52",
+    "risk": "مرتفع",
+    "top": "40%",
+    "left": "60%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "illegal_fire",
+        "class_ar": "حريق غير قانوني",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:30:52.009127"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "سلاح ناري",
+    "location": "منطقة الغابات",
+    "time": "2025-12-11 17:30:47",
+    "risk": "مرتفع",
+    "top": "55%",
+    "left": "45%",
+    "camera_id": 2,
+    "all_detections": [
+      {
+        "class": "gun",
+        "class_ar": "سلاح ناري",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:30:47.831911"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "سلاح ناري",
+    "location": "محمية تجريبية",
+    "time": "2025-12-11 17:30:47",
+    "risk": "مرتفع",
+    "top": "55%",
+    "left": "45%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "gun",
+        "class_ar": "سلاح ناري",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:30:47.831911"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "صياد",
+    "location": "منطقة الوادي",
+    "time": "2025-12-11 17:30:40",
+    "risk": "مرتفع",
+    "top": "55%",
+    "left": "20%",
+    "camera_id": 3,
+    "all_detections": [
+      {
+        "class": "hunter",
+        "class_ar": "صياد",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:30:40.671406"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "صياد",
+    "location": "محمية تجريبية",
+    "time": "2025-12-11 17:30:40",
+    "risk": "مرتفع",
+    "top": "55%",
+    "left": "20%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "hunter",
+        "class_ar": "صياد",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:30:40.671406"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "صياد",
+    "location": "المحمية الشمالية",
+    "time": "2025-12-11 17:30:34",
+    "risk": "مرتفع",
+    "top": "50%",
+    "left": "20%",
+    "camera_id": 1,
+    "all_detections": [
+      {
+        "class": "hunter",
+        "class_ar": "صياد",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:30:34.519051"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "صياد",
+    "location": "محمية تجريبية",
+    "time": "2025-12-11 17:30:34",
+    "risk": "مرتفع",
+    "top": "50%",
+    "left": "20%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "hunter",
+        "class_ar": "صياد",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:30:34.519051"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "منشار كهربائي",
+    "location": "منطقة الوادي",
+    "time": "2025-12-11 17:30:31",
+    "risk": "مرتفع",
+    "top": "40%",
+    "left": "70%",
+    "camera_id": 3,
+    "all_detections": [
+      {
+        "class": "chainsaw",
+        "class_ar": "منشار كهربائي",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:30:31.427580"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "منشار كهربائي",
+    "location": "محمية تجريبية",
+    "time": "2025-12-11 17:30:31",
+    "risk": "مرتفع",
+    "top": "40%",
+    "left": "70%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "chainsaw",
+        "class_ar": "منشار كهربائي",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:30:31.427580"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "سلاح ناري",
+    "location": "منطقة الوادي",
+    "time": "2025-12-11 17:29:49",
+    "risk": "مرتفع",
+    "top": "55%",
+    "left": "20%",
+    "camera_id": 3,
+    "all_detections": [
+      {
+        "class": "gun",
+        "class_ar": "سلاح ناري",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:29:49.582039"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "سلاح ناري",
+    "location": "محمية تجريبية",
+    "time": "2025-12-11 17:29:49",
+    "risk": "مرتفع",
+    "top": "55%",
+    "left": "20%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "gun",
+        "class_ar": "سلاح ناري",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:29:49.582039"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "منشار كهربائي",
+    "location": "منطقة الوادي",
+    "time": "2025-12-11 17:29:43",
+    "risk": "مرتفع",
+    "top": "65%",
+    "left": "70%",
+    "camera_id": 3,
+    "all_detections": [
+      {
+        "class": "chainsaw",
+        "class_ar": "منشار كهربائي",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:29:43.439605"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "منشار كهربائي",
+    "location": "محمية تجريبية",
+    "time": "2025-12-11 17:29:43",
+    "risk": "مرتفع",
+    "top": "65%",
+    "left": "70%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "chainsaw",
+        "class_ar": "منشار كهربائي",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:29:43.439605"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "حريق غير قانوني",
+    "location": "المحمية الشمالية",
+    "time": "2025-12-11 17:29:38",
+    "risk": "مرتفع",
+    "top": "40%",
+    "left": "50%",
+    "camera_id": 1,
+    "all_detections": [
+      {
+        "class": "illegal_fire",
+        "class_ar": "حريق غير قانوني",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:29:38.351549"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "حريق غير قانوني",
+    "location": "محمية تجريبية",
+    "time": "2025-12-11 17:29:38",
+    "risk": "مرتفع",
+    "top": "40%",
+    "left": "50%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "illegal_fire",
+        "class_ar": "حريق غير قانوني",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:29:38.351549"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "حريق غير قانوني",
+    "location": "منطقة الغابات",
+    "time": "2025-12-11 17:29:32",
+    "risk": "مرتفع",
+    "top": "50%",
+    "left": "50%",
+    "camera_id": 2,
+    "all_detections": [
+      {
+        "class": "illegal_fire",
+        "class_ar": "حريق غير قانوني",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:29:32.232909"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "حريق غير قانوني",
+    "location": "محمية تجريبية",
+    "time": "2025-12-11 17:29:32",
+    "risk": "مرتفع",
+    "top": "50%",
+    "left": "50%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "illegal_fire",
+        "class_ar": "حريق غير قانوني",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:29:32.232909"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "حريق غير قانوني",
+    "location": "المحمية الشمالية",
+    "time": "2025-12-11 17:29:29",
+    "risk": "مرتفع",
+    "top": "65%",
+    "left": "45%",
+    "camera_id": 1,
+    "all_detections": [
+      {
+        "class": "illegal_fire",
+        "class_ar": "حريق غير قانوني",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:29:29.101527"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "حريق غير قانوني",
+    "location": "محمية تجريبية",
+    "time": "2025-12-11 17:29:29",
+    "risk": "مرتفع",
+    "top": "65%",
+    "left": "45%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "illegal_fire",
+        "class_ar": "حريق غير قانوني",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:29:29.101527"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "سلاح ناري",
+    "location": "منطقة الغابات",
+    "time": "2025-12-11 17:29:22",
+    "risk": "مرتفع",
+    "top": "55%",
+    "left": "70%",
+    "camera_id": 2,
+    "all_detections": [
+      {
+        "class": "gun",
+        "class_ar": "سلاح ناري",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:29:22.974540"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "سلاح ناري",
+    "location": "محمية تجريبية",
+    "time": "2025-12-11 17:29:22",
+    "risk": "مرتفع",
+    "top": "55%",
+    "left": "70%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "gun",
+        "class_ar": "سلاح ناري",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:29:22.974540"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "حريق غير قانوني",
+    "location": "محمية تجريبية",
+    "time": "2025-12-11 17:19:52",
+    "risk": "مرتفع",
+    "top": "50%",
+    "left": "20%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "illegal_fire",
+        "class_ar": "حريق غير قانوني",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:19:52.431817"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "سلاح ناري",
+    "location": "محمية تجريبية",
+    "time": "2025-12-11 17:19:50",
+    "risk": "مرتفع",
+    "top": "65%",
+    "left": "50%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "gun",
+        "class_ar": "سلاح ناري",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:19:50.346037"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "صياد",
+    "location": "محمية تجريبية",
+    "time": "2025-12-11 17:19:48",
+    "risk": "مرتفع",
+    "top": "40%",
+    "left": "20%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "hunter",
+        "class_ar": "صياد",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:19:48.249562"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "قطع أشجار غير قانوني",
+    "location": "محمية تجريبية",
+    "time": "2025-12-11 17:19:46",
+    "risk": "مرتفع",
+    "top": "50%",
+    "left": "70%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "tree_cutting",
+        "class_ar": "قطع أشجار غير قانوني",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:19:46.173812"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "قطع أشجار غير قانوني",
+    "location": "المحمية الشمالية",
+    "time": "2025-12-11 17:19:14",
+    "risk": "مرتفع",
+    "top": "50%",
+    "left": "70%",
+    "camera_id": "Camera 0",
+    "all_detections": [
+      {
+        "class": "tree_cutting",
+        "class_ar": "قطع أشجار غير قانوني",
+        "confidence": 0.8940029144287109,
+        "bbox": [
+          2.9599609375,
+          153.2940216064453,
+          625.1689453125,
+          479.64251708984375
+        ],
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:19:14.939913"
+      },
+      {
+        "class": "tree_cutting",
+        "class_ar": "قطع أشجار غير قانوني",
+        "confidence": 0.8599399924278259,
+        "bbox": [
+          0.1335296630859375,
+          221.26239013671875,
+          91.64901733398438,
+          479.03887939453125
+        ],
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:19:14.940051"
+      },
+      {
+        "class": "tree_cutting",
+        "class_ar": "قطع أشجار غير قانوني",
+        "confidence": 0.44256851077079773,
+        "bbox": [
+          151.71665954589844,
+          328.3562927246094,
+          169.8030548095703,
+          379.5387878417969
+        ],
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:19:14.940159"
+      }
+    ],
+    "detection_count": 3
+  },
+  {
+    "type": "قطع أشجار غير قانوني",
+    "location": "المحمية الشمالية",
+    "time": "2025-12-11 17:19:04",
+    "risk": "مرتفع",
+    "top": "40%",
+    "left": "60%",
+    "camera_id": "Camera 0",
+    "all_detections": [
+      {
+        "class": "tree_cutting",
+        "class_ar": "قطع أشجار غير قانوني",
+        "confidence": 0.91454017162323,
+        "bbox": [
+          9.5689697265625,
+          158.27963256835938,
+          621.8076171875,
+          479.4257507324219
+        ],
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:19:04.804775"
+      },
+      {
+        "class": "tree_cutting",
+        "class_ar": "قطع أشجار غير قانوني",
+        "confidence": 0.5793291330337524,
+        "bbox": [
+          152.65603637695312,
+          328.49578857421875,
+          170.40060424804688,
+          383.09393310546875
+        ],
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:19:04.804910"
+      },
+      {
+        "class": "tree_cutting",
+        "class_ar": "قطع أشجار غير قانوني",
+        "confidence": 0.4321160614490509,
+        "bbox": [
+          0.11521148681640625,
+          394.047607421875,
+          53.02412414550781,
+          479.585205078125
+        ],
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:19:04.805129"
+      },
+      {
+        "class": "tree_cutting",
+        "class_ar": "قطع أشجار غير قانوني",
+        "confidence": 0.4237482249736786,
+        "bbox": [
+          184.6213836669922,
+          326.30535888671875,
+          204.2141876220703,
+          356.45269775390625
+        ],
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:19:04.805239"
+      }
+    ],
+    "detection_count": 4
+  },
+  {
+    "type": "قطع أشجار غير قانوني",
+    "location": "المحمية الشمالية",
+    "time": "2025-12-11 17:18:54",
+    "risk": "مرتفع",
+    "top": "55%",
+    "left": "20%",
+    "camera_id": "Camera 0",
+    "all_detections": [
+      {
+        "class": "tree_cutting",
+        "class_ar": "قطع أشجار غير قانوني",
+        "confidence": 0.9058619737625122,
+        "bbox": [
+          10.5865478515625,
+          155.51927185058594,
+          631.7091064453125,
+          479.5853271484375
+        ],
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:18:54.561803"
+      },
+      {
+        "class": "tree_cutting",
+        "class_ar": "قطع أشجار غير قانوني",
+        "confidence": 0.8877151608467102,
+        "bbox": [
+          0.21578216552734375,
+          213.78594970703125,
+          96.73933410644531,
+          479.37384033203125
+        ],
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:18:54.561859"
+      }
+    ],
+    "detection_count": 2
+  },
+  {
+    "type": "قطع أشجار غير قانوني",
+    "location": "المحمية الشمالية",
+    "time": "2025-12-11 17:18:44",
+    "risk": "مرتفع",
+    "top": "55%",
+    "left": "45%",
+    "camera_id": "Camera 0",
+    "all_detections": [
+      {
+        "class": "tree_cutting",
+        "class_ar": "قطع أشجار غير قانوني",
+        "confidence": 0.8921562433242798,
+        "bbox": [
+          0.19561004638671875,
+          207.580078125,
+          99.09330749511719,
+          479.449951171875
+        ],
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:18:44.059503"
+      },
+      {
+        "class": "tree_cutting",
+        "class_ar": "قطع أشجار غير قانوني",
+        "confidence": 0.8771854043006897,
+        "bbox": [
+          49.26751708984375,
+          168.36697387695312,
+          566.9006958007812,
+          479.7497863769531
+        ],
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:18:44.059567"
+      },
+      {
+        "class": "tree_cutting",
+        "class_ar": "قطع أشجار غير قانوني",
+        "confidence": 0.6607340574264526,
+        "bbox": [
+          150.26004028320312,
+          323.0734558105469,
+          177.71859741210938,
+          395.9244689941406
+        ],
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:18:44.059606"
+      }
+    ],
+    "detection_count": 3
+  },
+  {
+    "type": "قطع أشجار غير قانوني",
+    "location": "المحمية الشمالية",
+    "time": "2025-12-11 17:18:33",
+    "risk": "مرتفع",
+    "top": "30%",
+    "left": "60%",
+    "camera_id": "Camera 0",
+    "all_detections": [
+      {
+        "class": "tree_cutting",
+        "class_ar": "قطع أشجار غير قانوني",
+        "confidence": 0.9018018841743469,
+        "bbox": [
+          75.18853759765625,
+          158.03500366210938,
+          594.6572265625,
+          479.5229187011719
+        ],
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:18:33.173956"
+      },
+      {
+        "class": "tree_cutting",
+        "class_ar": "قطع أشجار غير قانوني",
+        "confidence": 0.8811063170433044,
+        "bbox": [
+          0.29203033447265625,
+          199.95907592773438,
+          108.34956359863281,
+          479.1834411621094
+        ],
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:18:33.174138"
+      },
+      {
+        "class": "tree_cutting",
+        "class_ar": "قطع أشجار غير قانوني",
+        "confidence": 0.5200334191322327,
+        "bbox": [
+          152.5911102294922,
+          326.65911865234375,
+          171.88710021972656,
+          385.18243408203125
+        ],
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:18:33.174199"
+      }
+    ],
+    "detection_count": 3
+  },
+  {
+    "type": "منشار كهربائي",
+    "location": "المحمية الجنوبية",
+    "time": "2025-12-11 17:17:30",
+    "risk": "مرتفع",
+    "top": "50%",
+    "left": "20%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "chainsaw",
+        "class_ar": "منشار كهربائي",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:17:30.478368"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "منشار كهربائي",
+    "location": "محمية تجريبية",
+    "time": "2025-12-11 17:17:30",
+    "risk": "مرتفع",
+    "top": "50%",
+    "left": "20%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "chainsaw",
+        "class_ar": "منشار كهربائي",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:17:30.478368"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "حريق غير قانوني",
+    "location": "منطقة الغابات",
+    "time": "2025-12-11 17:17:27",
+    "risk": "مرتفع",
+    "top": "50%",
+    "left": "60%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "illegal_fire",
+        "class_ar": "حريق غير قانوني",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:17:27.379743"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "حريق غير قانوني",
+    "location": "محمية تجريبية",
+    "time": "2025-12-11 17:17:27",
+    "risk": "مرتفع",
+    "top": "50%",
+    "left": "60%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "illegal_fire",
+        "class_ar": "حريق غير قانوني",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:17:27.379743"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "فأس",
+    "location": "المحمية الشرقية",
+    "time": "2025-12-11 17:17:21",
+    "risk": "مرتفع",
+    "top": "40%",
+    "left": "60%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "axe",
+        "class_ar": "فأس",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:17:21.255613"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "فأس",
+    "location": "محمية تجريبية",
+    "time": "2025-12-11 17:17:21",
+    "risk": "مرتفع",
+    "top": "40%",
+    "left": "60%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "axe",
+        "class_ar": "فأس",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:17:21.255613"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "سلاح ناري",
+    "location": "منطقة الغابات",
+    "time": "2025-12-11 17:17:15",
+    "risk": "مرتفع",
+    "top": "55%",
+    "left": "60%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "gun",
+        "class_ar": "سلاح ناري",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:17:15.142057"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "سلاح ناري",
+    "location": "محمية تجريبية",
+    "time": "2025-12-11 17:17:15",
+    "risk": "مرتفع",
+    "top": "55%",
+    "left": "60%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "gun",
+        "class_ar": "سلاح ناري",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:17:15.142057"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "سلاح ناري",
+    "location": "المحمية الشرقية",
+    "time": "2025-12-11 17:17:10",
+    "risk": "مرتفع",
+    "top": "50%",
+    "left": "60%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "gun",
+        "class_ar": "سلاح ناري",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:17:10.993131"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "سلاح ناري",
+    "location": "محمية تجريبية",
+    "time": "2025-12-11 17:17:10",
+    "risk": "مرتفع",
+    "top": "50%",
+    "left": "60%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "gun",
+        "class_ar": "سلاح ناري",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:17:10.993131"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "منشار كهربائي",
+    "location": "المحمية الغربية",
+    "time": "2025-12-11 17:17:05",
+    "risk": "مرتفع",
+    "top": "55%",
+    "left": "50%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "chainsaw",
+        "class_ar": "منشار كهربائي",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:17:05.849984"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "منشار كهربائي",
+    "location": "محمية تجريبية",
+    "time": "2025-12-11 17:17:05",
+    "risk": "مرتفع",
+    "top": "55%",
+    "left": "50%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "chainsaw",
+        "class_ar": "منشار كهربائي",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:17:05.849984"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "قطع أشجار غير قانوني",
+    "location": "المحمية الجنوبية",
+    "time": "2025-12-11 17:17:00",
+    "risk": "مرتفع",
+    "top": "40%",
+    "left": "60%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "tree_cutting",
+        "class_ar": "قطع أشجار غير قانوني",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:17:00.737221"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "قطع أشجار غير قانوني",
+    "location": "محمية تجريبية",
+    "time": "2025-12-11 17:17:00",
+    "risk": "مرتفع",
+    "top": "40%",
+    "left": "60%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "tree_cutting",
+        "class_ar": "قطع أشجار غير قانوني",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:17:00.737221"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "فأس",
+    "location": "المحمية الغربية",
+    "time": "2025-12-11 17:16:55",
+    "risk": "مرتفع",
+    "top": "50%",
+    "left": "45%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "axe",
+        "class_ar": "فأس",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:16:55.599217"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "فأس",
+    "location": "محمية تجريبية",
+    "time": "2025-12-11 17:16:55",
+    "risk": "مرتفع",
+    "top": "50%",
+    "left": "45%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "axe",
+        "class_ar": "فأس",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:16:55.599217"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "صياد",
+    "location": "منطقة الغابات",
+    "time": "2025-12-11 17:16:51",
+    "risk": "مرتفع",
+    "top": "50%",
+    "left": "50%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "hunter",
+        "class_ar": "صياد",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:16:51.485314"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "صياد",
+    "location": "محمية تجريبية",
+    "time": "2025-12-11 17:16:51",
+    "risk": "مرتفع",
+    "top": "50%",
+    "left": "50%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "hunter",
+        "class_ar": "صياد",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:16:51.485314"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "حريق غير قانوني",
+    "location": "المحمية الشمالية",
+    "time": "2025-12-11 17:16:46",
+    "risk": "مرتفع",
+    "top": "65%",
+    "left": "20%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "illegal_fire",
+        "class_ar": "حريق غير قانوني",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:16:46.379198"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "حريق غير قانوني",
+    "location": "محمية تجريبية",
+    "time": "2025-12-11 17:16:46",
+    "risk": "مرتفع",
+    "top": "65%",
+    "left": "20%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "illegal_fire",
+        "class_ar": "حريق غير قانوني",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:16:46.379198"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "فأس",
+    "location": "المحمية الجنوبية",
+    "time": "2025-12-11 17:12:41",
+    "risk": "مرتفع",
+    "top": "30%",
+    "left": "60%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "axe",
+        "class_ar": "فأس",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:12:41.760904"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "فأس",
+    "location": "محمية تجريبية",
+    "time": "2025-12-11 17:12:41",
+    "risk": "مرتفع",
+    "top": "30%",
+    "left": "60%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "axe",
+        "class_ar": "فأس",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:12:41.760904"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "منشار كهربائي",
+    "location": "المحمية الشمالية",
+    "time": "2025-12-11 17:12:36",
+    "risk": "مرتفع",
+    "top": "50%",
+    "left": "20%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "chainsaw",
+        "class_ar": "منشار كهربائي",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:12:36.645207"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "منشار كهربائي",
+    "location": "محمية تجريبية",
+    "time": "2025-12-11 17:12:36",
+    "risk": "مرتفع",
+    "top": "50%",
+    "left": "20%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "chainsaw",
+        "class_ar": "منشار كهربائي",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:12:36.645207"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "قطع أشجار غير قانوني",
+    "location": "المحمية الغربية",
+    "time": "2025-12-11 17:12:28",
+    "risk": "مرتفع",
+    "top": "50%",
+    "left": "50%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "tree_cutting",
+        "class_ar": "قطع أشجار غير قانوني",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:12:28.527065"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "قطع أشجار غير قانوني",
+    "location": "محمية تجريبية",
+    "time": "2025-12-11 17:12:28",
+    "risk": "مرتفع",
+    "top": "50%",
+    "left": "50%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "tree_cutting",
+        "class_ar": "قطع أشجار غير قانوني",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:12:28.527065"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "حريق غير قانوني",
+    "location": "منطقة الغابات",
+    "time": "2025-12-11 17:12:23",
+    "risk": "مرتفع",
+    "top": "30%",
+    "left": "45%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "illegal_fire",
+        "class_ar": "حريق غير قانوني",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:12:23.463460"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "حريق غير قانوني",
+    "location": "محمية تجريبية",
+    "time": "2025-12-11 17:12:23",
+    "risk": "مرتفع",
+    "top": "30%",
+    "left": "45%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "illegal_fire",
+        "class_ar": "حريق غير قانوني",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:12:23.463460"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "حريق غير قانوني",
+    "location": "محمية تجريبية",
+    "time": "2025-12-11 17:10:52",
+    "risk": "مرتفع",
+    "top": "30%",
+    "left": "60%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "illegal_fire",
+        "class_ar": "حريق غير قانوني",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:10:52.636168"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "سلاح ناري",
+    "location": "محمية تجريبية",
+    "time": "2025-12-11 17:10:50",
+    "risk": "مرتفع",
+    "top": "50%",
+    "left": "20%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "gun",
+        "class_ar": "سلاح ناري",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:10:50.574233"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "صياد",
+    "location": "محمية تجريبية",
+    "time": "2025-12-11 17:10:48",
+    "risk": "مرتفع",
+    "top": "50%",
+    "left": "60%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "hunter",
+        "class_ar": "صياد",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:10:48.487483"
+      }
+    ],
+    "detection_count": 1
+  },
+  {
+    "type": "قطع أشجار غير قانوني",
+    "location": "محمية تجريبية",
+    "time": "2025-12-11 17:10:46",
+    "risk": "مرتفع",
+    "top": "55%",
+    "left": "60%",
+    "camera_id": "Simulation",
+    "all_detections": [
+      {
+        "class": "tree_cutting",
+        "class_ar": "قطع أشجار غير قانوني",
+        "confidence": 0.85,
+        "risk_level": "مرتفع",
+        "timestamp": "2025-12-11T17:10:46.482301"
+      }
+    ],
+    "detection_count": 1
+  }
+]

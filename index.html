@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <title>نظام حماية البيئة الذكي – نموذج تجريبي</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body dir="rtl">
+
+  <!-- Header -->
+  <header class="app-header">
+    <h1>نظام حماية البيئة الذكي</h1>
+    <p>Smart Enviro Protect System – نموذج تجريبي</p>
+  </header>
+
+  <!-- Tabs Navigation -->
+  <nav class="tabs-nav">
+    <button class="tab-btn active" data-tab="map">عرض الخريطة</button>
+    <button class="tab-btn" data-tab="cameras">كاميرات المراقبة</button>
+    <button class="tab-btn" data-tab="test">اختبار النموذج</button>
+  </nav>
+
+  <!-- Main Layout -->
+  <main class="layout">
+    <!-- Left Panel (Dashboard - Hidden on Test Tab) -->
+    <section class="left-panel" id="dashboardPanel">
+      <div class="card simulate-card">
+        <h2>لوحة المعلومات | نظام الرصد التلقائي</h2>
+        
+        <!-- Statistics Dashboard -->
+        <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 16px;">
+          <div style="background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%); padding: 16px; border-radius: 8px; border-left: 3px solid #1976d2;">
+            <div style="font-size: 11px; color: #1565c0; font-weight: 600; margin-bottom: 6px; letter-spacing: 0.5px; text-transform: uppercase;">إجمالي المخالفات</div>
+            <div id="totalViolations" style="font-size: 32px; font-weight: 700; color: #1565c0; font-family: 'Arial', sans-serif;">0</div>
+          </div>
+          <div style="background: linear-gradient(135deg, #fff3e0 0%, #ffe0b2 100%); padding: 16px; border-radius: 8px; border-left: 3px solid #f57c00;">
+            <div style="font-size: 11px; color: #e65100; font-weight: 600; margin-bottom: 6px; letter-spacing: 0.5px; text-transform: uppercase;">المدن المرصودة</div>
+            <div id="citiesCount" style="font-size: 32px; font-weight: 700; color: #e65100; font-family: 'Arial', sans-serif;">0</div>
+          </div>
+        </div>
+
+        <!-- Violation Types Breakdown -->
+        <div style="background: #ffffff; padding: 16px; border-radius: 8px; margin-bottom: 16px; border: 1px solid #e0e0e0;">
+          <div style="font-size: 12px; color: #424242; font-weight: 600; margin-bottom: 12px; letter-spacing: 0.3px; text-transform: uppercase; border-bottom: 2px solid #f5f5f5; padding-bottom: 8px;">تصنيف المخالفات</div>
+          <div id="violationTypes" style="display: flex; flex-direction: column; gap: 8px;">
+            <div style="color: #9e9e9e; font-size: 13px; text-align: center; padding: 12px;">لم يتم رصد مخالفات بعد</div>
+          </div>
+        </div>
+
+        <!-- Cities Dashboard -->
+        <div style="background: #ffffff; padding: 16px; border-radius: 8px; margin-bottom: 16px; border: 1px solid #e0e0e0;">
+          <div style="font-size: 12px; color: #424242; font-weight: 600; margin-bottom: 12px; letter-spacing: 0.3px; text-transform: uppercase; border-bottom: 2px solid #f5f5f5; padding-bottom: 8px;">المدن المرصودة</div>
+          <div id="citiesList" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px;">
+            <div style="color: #9e9e9e; font-size: 13px; text-align: center; width: 100%; padding: 12px; grid-column: 1 / -1;">لا توجد بيانات</div>
+          </div>
+        </div>
+
+        <!-- Status Info -->
+        <div style="display: flex; justify-content: space-between; align-items: center; padding: 14px 16px; background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%); border-radius: 8px; border-left: 3px solid #0f9b0f;">
+          <div>
+            <div style="font-size: 11px; color: #2e7d32; font-weight: 600; margin-bottom: 4px; letter-spacing: 0.5px; text-transform: uppercase;">حالة النظام</div>
+            <div style="font-size: 13px; color: #1b5e20; font-weight: 600;">الرصد التلقائي نشط</div>
+          </div>
+          <div style="display: flex; align-items: center; gap: 8px;">
+            <span class="status-dot" id="autoDetectDot" style="width: 10px; height: 10px; background: #0f9b0f; border-radius: 50%; animation: pulse 2s infinite;"></span>
+            <span id="nextDetectionCountdown" style="font-size: 12px; color: #2e7d32; font-weight: 600;">--</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Right Panel -->
+    <section class="right-panel">
+      <!-- Map Tab Content -->
+      <div class="tab-content active" id="mapTab">
+        <div class="card map-card">
+          <h2>عرض الخريطة – المنطقة المحمية</h2>
+          <div id="mapContainer" style="height: 450px; border-radius: 12px; overflow: hidden;"></div>
+        </div>
+        
+        <div class="card violations-card" style="margin-top: 24px;">
+          <h2>قائمة المخالفات المرصودة</h2>
+          <div id="emptyState" class="empty-state">لا توجد مخالفات مرصودة بعد</div>
+          <ul id="violationsList" class="violations-list" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; max-height: 400px;">
+
+          </ul>
+        </div>
+      </div>
+
+      <!-- Test Model Tab Content -->
+      <div class="tab-content" id="testTab">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+          <!-- AI Video Detection Test -->
+          <div class="card test-card">
+            <h2>اختبار الكشف بالذكاء الاصطناعي - بث مباشر</h2>
+            <p style="color: #666; margin-bottom: 20px; font-size: 14px;">شاهد الكشف المباشر عن المخالفات البيئية من الكاميرا</p>
+            
+            <div class="test-controls" style="margin-bottom: 15px;">
+              <button id="startVideoBtn" class="btn-primary" style="font-size: 14px; padding: 10px 20px;">
+                تشغيل البث المباشر
+              </button>
+              <button id="stopVideoBtn" class="btn-primary" style="background: #d32f2f; display: none; font-size: 14px; padding: 10px 20px;">
+                إيقاف البث
+              </button>
+              <div id="videoStatus" style="margin-top: 10px; padding: 8px 16px; background: #f5f5f5; border-radius: 20px; display: inline-flex; align-items: center; gap: 8px;">
+                <span class="status-dot" style="width: 10px; height: 10px; background: #999; border-radius: 50%;"></span>
+                <span id="statusText">غير نشط</span>
+              </div>
+            </div>
+
+            <div class="video-container" style="position: relative; background: #000; min-height: 480px; border-radius: 8px; overflow: hidden;">
+              <video id="videoFeed" autoplay playsinline style="display: none;"></video>
+              <canvas id="detectionCanvas" style="display: none; width: 100%; height: 100%; position: absolute; top: 0; left: 0;"></canvas>
+              <div id="noVideoMsg" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); color: #999; z-index: 10; text-align: center; width: 100%;">
+                انقر على "تشغيل البث المباشر" لبدء الكشف
+              </div>
+            </div>
+          </div>
+
+          <!-- AI Audio Test -->
+          <div class="card test-card">
+            <h2>اختبار الصوت بالذكاء الاصطناعي</h2>
+            <p style="color: #666; margin-bottom: 15px; font-size: 14px;">الكشف الصوتي عن المخالفات البيئية باستخدام نموذج YAMNet من Google</p>
+            
+            <div class="test-controls" style="margin-bottom: 15px;">
+              <button id="startAudioBtn" class="btn-primary" style="font-size: 14px; padding: 10px 20px;">
+                 تشغيل الكشف الصوتي
+              </button>
+              <button id="stopAudioBtn" class="btn-primary" style="background: #d32f2f; display: none; font-size: 14px; padding: 10px 20px;">
+                 إيقاف الكشف
+              </button>
+              <div id="audioStatus" style="margin-top: 10px; padding: 8px 16px; background: #f5f5f5; border-radius: 20px; display: inline-flex; align-items: center; gap: 8px;">
+                <span class="status-dot" style="width: 10px; height: 10px; background: #999; border-radius: 50%;"></span>
+                <span id="audioStatusText">غير نشط</span>
+              </div>
+            </div>
+
+            <div class="audio-visualizer" style="position: relative; background: #f9f9f9; border-radius: 8px; padding: 20px; min-height: 350px;">
+              <canvas id="audioCanvas" style="display: block; width: 100%; height: 300px; background: #fff; border-radius: 8px;"></canvas>
+              <div id="noAudioMsg" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); color: #999; text-align: center; width: 80%;">
+                انقر على "تشغيل الكشف الصوتي" لبدء التحليل
+              </div>
+            </div>
+
+            <div id="audioDetectionResults" style="margin-top: 15px; padding: 15px; background: #fff; border-radius: 8px; border: 1px solid #e0e0e0; display: none;">
+              <h3 style="font-size: 14px; color: #424242; margin-bottom: 10px;">نتائج الكشف الصوتي:</h3>
+              <div id="audioDetectionList" style="font-size: 13px; color: #666;">
+                جارٍ التحليل...
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cameras Tab Content -->
+      <div class="tab-content" id="camerasTab">
+        <div class="cameras-grid">
+          <div class="card camera-card">
+            <h3>كاميرا 1 - المحمية الشمالية</h3>
+            <div class="camera-feed">
+              <img id="camera1" src="" alt="لا توجد بيانات من الكاميرا" class="camera-image">
+              <div class="camera-status">
+                <span class="status-dot"></span>
+                <span>جارٍ المراقبة...</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card camera-card">
+            <h3>كاميرا 2 - منطقة الغابات</h3>
+            <div class="camera-feed">
+              <img id="camera2" src="" alt="لا توجد بيانات من الكاميرا" class="camera-image">
+              <div class="camera-status">
+                <span class="status-dot"></span>
+                <span>جارٍ المراقبة...</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card camera-card">
+            <h3>كاميرا 3 - منطقة الوادي</h3>
+            <div class="camera-feed">
+              <img id="camera3" src="" alt="لا توجد بيانات من الكاميرا" class="camera-image">
+              <div class="camera-status">
+                <span class="status-dot"></span>
+                <span>جارٍ المراقبة...</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Violations Tab Content -->
+      <div class="tab-content" id="violationsTab">
+        <div class="card map-card">
+          <h2>عرض الخريطة – المنطقة المحمية</h2>
+          <div id="mapContainer2">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3710779.4418716924!2d42.52423!3d24.774265!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x15e7b33fe7952a41%3A0x5960504bc21ab69b!2sSaudi%20Arabia!5e0!3m2!1sen!2ssa!4v1234567890"
+              width="100%"
+              height="450"
+              style="border:0; border-radius: 12px;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+      </div>
+
+      <!-- Violation Details Card (Hidden on Test Tab) -->
+      <div class="card details-card" id="violationDetailsCard">
+        <h2>تفاصيل البلاغ</h2>
+        <p id="noViolationMsg">لم يتم رصد أي مخالفة حتى الآن.</p>
+
+        <div id="violationDetails" class="hidden">
+          <p><strong>نوع المخالفة:</strong> <span id="vType"></span></p>
+          <p><strong>الموقع:</strong> <span id="vLocation"></span></p>
+          <p><strong>الوقت:</strong> <span id="vTime"></span></p>
+          <p><strong>مستوى الخطورة:</strong> <span id="vRisk"></span></p>
+
+          <a href="absher_mock.html" target="_blank" class="btn-primary">
+            إرسال البلاغ إلى أبشر (نموذج توضيحي)
+          </a>
+
+          <p class="hint">
+            هذا يمثل التكامل الرسمي مع منصة أبشر لإرسال البلاغات للجهات المختصة.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

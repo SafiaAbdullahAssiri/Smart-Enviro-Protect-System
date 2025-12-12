@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <title>أبشر – بلاغ مخالفة بيئية</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f1f3f5;
+      padding: 20px;
+      direction: rtl;
+    }
+
+    h1 {
+      margin-top: 0;
+      color: #0b3b5c;
+    }
+
+    .box {
+      background: #ffffff;
+      padding: 18px 20px;
+      border-radius: 10px;
+      max-width: 450px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    }
+
+    .box p {
+      margin: 8px 0;
+      font-size: 14px;
+    }
+
+    .label {
+      font-weight: bold;
+    }
+
+    .status {
+      color: #1f7a1f;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <h1>منصة أبشر – استقبال بلاغ بيئي (نموذج توضيحي)</h1>
+  <p>هذه الصفحة تمثل نموذجًا توضيحيًا فقط للتكامل مع منصة أبشر.</p>
+
+  <div class="box">
+    <p><span class="label">نوع المخالفة:</span> احتطاب غير نظامي</p>
+    <p><span class="label">الحالة:</span> <span class="status">تم إرسال البلاغ إلى الأمن البيئي</span></p>
+    <p><span class="label">المصدر:</span> نظام حماية البيئة الذكي</p>
+    <p><span class="label">وقت الاستلام:</span> <span id="timeReceived"></span></p>
+  </div>
+
+  <script>
+    document.getElementById("timeReceived").textContent = new Date().toLocaleString("ar-SA");
+  </script>
+</body>
+</html>
