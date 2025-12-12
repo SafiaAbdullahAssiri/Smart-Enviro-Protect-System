@@ -11,6 +11,15 @@ AI-powered environmental monitoring system for real-time video and audio violati
 - Dashboard with statistics and reports
 - Detects: vehicles, chainsaw sounds, machinery, gunshots, animals, human voice
 
+## Photos:
+
+![اختبار النموذج](image.png)
+
+![كاميرات المراقية](image-1.png)
+
+![عرض الخريطة](image-2.png)
+
+
 ## Quick Start
 
 Prerequisites:
